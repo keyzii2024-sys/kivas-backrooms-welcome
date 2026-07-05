@@ -1,7 +1,7 @@
 import { useEffect, useMemo, useState } from 'react'
 import './App.css'
 
-const asset = (name) => `/backrooms-assets/${name}`
+const asset = (name) => `${import.meta.env.BASE_URL}backrooms-assets/${name}`
 
 const imagePool = Array.from({ length: 72 }, (_, index) => {
   const n = String(index + 1).padStart(3, '0')
@@ -333,7 +333,10 @@ function App() {
           </p>
         </div>
         <div className="experience-stage">
-          <div className="mood-preview">
+          <div
+            className="mood-preview"
+            style={{ '--mood-bg': `url("${asset('backrooms_040.jpg')}")` }}
+          >
             <div className="level-badge">LEVEL / {activeMood.key.toUpperCase()}</div>
             <MoodText mood={activeMood} />
             <p>{activeMood.note}</p>

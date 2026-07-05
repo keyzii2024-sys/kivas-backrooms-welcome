@@ -476,7 +476,7 @@
   border-radius: 8px;
   background:
     linear-gradient(135deg, rgba(255, 255, 255, 0.11), rgba(255, 255, 255, 0.03)),
-    url('/backrooms-assets/backrooms_040.jpg') center / cover;
+    var(--mood-bg) center / cover;
   background-blend-mode: overlay, normal;
   box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.14);
 }
