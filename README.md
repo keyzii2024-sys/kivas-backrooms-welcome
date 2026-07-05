@@ -1,16 +1,19 @@
-# React + Vite
+# Kiva's Backrooms Welcome
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+AI visual designer portfolio inspired by Backrooms film references, warm glass
+materials, restrained cinematic typography, and ReactBits-style interaction
+patterns.
 
-Currently, two official plugins are available:
+## Scripts
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- `npm run dev` starts the local Vite server.
+- `npm run build` creates the production bundle.
+- `npm run preview` previews the production bundle locally.
 
-## React Compiler
+## Deploy
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Vercel can import this repository directly. Use:
 
-## Expanding the Oxlint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+- Framework preset: `Vite`
+- Build command: `npm run build`
+- Output directory: `dist`
